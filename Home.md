@@ -1,1 +1,1 @@
-相关文档 [点击此处](https://xgpjuns-organization.gitbook.io/xgplottery/)
+相关文档 [点击此处](https://xgpjun.github.io/XL-wiki/)
